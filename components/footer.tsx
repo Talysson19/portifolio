@@ -9,8 +9,7 @@ export function Footer() {
             <div>
               <h3 className="text-lg font-bold mb-4">Talysson Moura</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Desenvolvedor de Software e Analista de Dados especializado em criar soluções digitais eficientes e
-                insights acionáveis.
+                Desenvolvedor de Software com experiência em criação de aplicações web. Apaixonado por tecnologia e sempre em busca de novos desafios.
               </p>
             </div>
 

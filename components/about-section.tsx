@@ -10,20 +10,20 @@ export function AboutSection() {
 
           <div className="space-y-6 mb-16">
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              Sou um estudante de Ciência da Computação (6º período) com um forte perfil técnico e paixão por transformar dados em insights e ideias em soluções de software. 
-
-Tenho experiência acadêmica em linguagens como C, C++, C#, Java e JavaScript, além de conhecimento em tecnologias web (HTML, CSS, React) e bancos de dados (SQL Server, MySQL e Neo4j). 
+              Sou estudante de Ciência da Computação (7º período) com foco em desenvolvimento de software.
+              Tenho experiência em desenvolvimento full-stack, integração com bancos de dados e atuação como
+              Product Owner em uma instituição financeira, o que me trouxe forte entendimento de negócio,
+              priorização de backlog e comunicação com stakeholders.
             </p>
             <p className="text-base sm:text-lg text-muted-foreground leading-relaxed">
-              Minhas habilidades se estendem à Análise de Dados e Business Intelligence (BI), com domínio de ferramentas como Power BI, Excel Avançado, SQL e Python básico. 
-
-
-Possuo um perfil proativo, com experiência em projetos acadêmicos, e valorizo o trabalho em equipe e a comunicação eficaz. Meu objetivo é aplicar meu conhecimento para desenvolver soluções eficientes e gerar insights estratégicos, especialmente nos mercados financeiro e tecnológico.
+              Tecnologias e ferramentas: PHP, Node.js, JavaScript, TypeScript, React, Next.js. Bancos de dados:
+              Postgres, SQL Server e MySQL. DevOps: Azure DevOps (pipelines e gestão de backlog). Metodologias:
+              Kanban e práticas ágeis.
             </p>
           </div>
 
           <div className="mb-16">
-            <h3 className="text-2xl sm:text-3xl font-bold mb-8 text-center">Formação</h3>
+            <h3 className="text-2xl sm:text-3xl font-bold mb-8 text-center">Formação & Experiência</h3>
             <div className="grid md:grid-cols-2 gap-6">
               <Card className="bg-card border-border">
                 <CardHeader>
@@ -34,15 +34,14 @@ Possuo um perfil proativo, com experiência em projetos acadêmicos, e valorizo 
                     <div className="flex-1">
                       <CardTitle className="text-xl mb-2">Ciência da Computação</CardTitle>
                       <p className="text-sm text-muted-foreground">UNIFENAS - Alfenas, MG</p>
-                      <p className="text-sm text-muted-foreground">2023 - Cursando (6º período)</p>
+                      <p className="text-sm text-muted-foreground">2023 - Cursando (7º período)</p>
                     </div>
                   </div>
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Formação sólida em algoritmos e estruturas de dados. Possuo conhecimento em programação orientada a
-                    objetos (POO) e experiência em backend, frontend, banco de dados e introdução à inteligência
-                    artificial.
+                    Formação em algoritmos, estrutura de dados e engenharia de software. Experiência em projetos
+                    acadêmicos e aplicações web.
                   </p>
                 </CardContent>
               </Card>
@@ -54,15 +53,16 @@ Possuo um perfil proativo, com experiência em projetos acadêmicos, e valorizo 
                       <Code2 className="h-6 w-6 text-primary" />
                     </div>
                     <div className="flex-1">
-                      <CardTitle className="text-xl mb-2">Desenvolvedor Front-End</CardTitle>
-                      <p className="text-sm text-muted-foreground">OneBitCode</p>
-                      <p className="text-sm text-muted-foreground">2023</p>
+                      <CardTitle className="text-xl mb-2">Product Owner (Financeiro)</CardTitle>
+                      <p className="text-sm text-muted-foreground">Experiência prática</p>
+                      <p className="text-sm text-muted-foreground">Priorização, refinamento e alinhamento de times</p>
                     </div>
                   </div>
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Especialização em tecnologias web modernas e melhores práticas de desenvolvimento.
+                    Atuação integrando visão de negócio e entregas técnicas, com foco em valor ao usuário e evolução
+                    incremental do produto.
                   </p>
                 </CardContent>
               </Card>
@@ -72,7 +72,7 @@ Possuo um perfil proativo, com experiência em projetos acadêmicos, e valorizo 
           <div>
             <h3 className="text-2xl sm:text-3xl font-bold mb-8 text-center">Habilidades Técnicas</h3>
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20">
+              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300">
                 <CardHeader>
                   <div className="p-3 bg-primary/10 rounded-lg w-fit mb-3">
                     <Code2 className="h-6 w-6 text-primary" />
@@ -81,13 +81,13 @@ Possuo um perfil proativo, com experiência em projetos acadêmicos, e valorizo 
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    React, Next.js, TypeScript, Node.js, HTML, CSS e tecnologias modernas para criar aplicações robustas
-                    e escaláveis.
+                    React, Next.js, TypeScript, Node.js, HTML e CSS para construção de interfaces e aplicações
+                    escaláveis.
                   </p>
                 </CardContent>
               </Card>
 
-              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20">
+              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300">
                 <CardHeader>
                   <div className="p-3 bg-primary/10 rounded-lg w-fit mb-3">
                     <Database className="h-6 w-6 text-primary" />
@@ -96,67 +96,65 @@ Possuo um perfil proativo, com experiência em projetos acadêmicos, e valorizo 
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Experiência com bancos relacionais e não relacionais como SQL Server, MySQL e Neo4j para
-                    armazenamento eficiente.
+                    Projetos com Postgres, modelagem relacional e otimização de consultas para aplicações reais.
                   </p>
                 </CardContent>
               </Card>
 
-              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20">
+              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300">
                 <CardHeader>
                   <div className="p-3 bg-primary/10 rounded-lg w-fit mb-3">
                     <BarChart3 className="h-6 w-6 text-primary" />
                   </div>
-                  <CardTitle className="text-lg">Análise de Dados</CardTitle>
+                  <CardTitle className="text-lg">Back-end</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Modelagem e Limpeza de Dados, Python (Pandas, NumPy) e SQL para análise e manipulação de grandes
-                    volumes de dados.
+                    Desenvolvimento backend com PHP e Node.js, APIs REST, autenticação e integrações com bancos
+                    relacionais.
                   </p>
                 </CardContent>
               </Card>
 
-              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20">
+              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300">
                 <CardHeader>
                   <div className="p-3 bg-primary/10 rounded-lg w-fit mb-3">
                     <LineChart className="h-6 w-6 text-primary" />
                   </div>
-                  <CardTitle className="text-lg">Ferramentas de BI</CardTitle>
+                  <CardTitle className="text-lg">DevOps & Ferramentas</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Power BI, Tableau e Google Looker Studio para criação de dashboards interativos e visualização de
-                    dados.
+                    Azure DevOps para CI/CD e gestão de backlog; experiência com Kanban e práticas ágeis.
                   </p>
                 </CardContent>
               </Card>
 
-              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20">
+              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300">
                 <CardHeader>
                   <div className="p-3 bg-primary/10 rounded-lg w-fit mb-3">
                     <Users className="h-6 w-6 text-primary" />
                   </div>
-                  <CardTitle className="text-lg">Metodologias Ágeis</CardTitle>
+                  <CardTitle className="text-lg">Produto & Metodologias</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Experiência com Scrum e Kanban para trabalho em equipe e gestão de projetos em ambientes dinâmicos.
+                    Experiência como Product Owner, priorização de backlog, refinamento de histórias e alinhamento
+                    com stakeholders.
                   </p>
                 </CardContent>
               </Card>
 
-              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300 hover:shadow-lg hover:shadow-primary/20">
+              <Card className="bg-card border-border hover:bg-muted hover:border-primary/50 hover:scale-105 transition-all duration-300">
                 <CardHeader>
                   <div className="p-3 bg-primary/10 rounded-lg w-fit mb-3">
                     <TestTube className="h-6 w-6 text-primary" />
                   </div>
-                  <CardTitle className="text-lg">Testes</CardTitle>
+                  <CardTitle className="text-lg">Qualidade & Testes</CardTitle>
                 </CardHeader>
                 <CardContent>
                   <p className="text-sm text-muted-foreground leading-relaxed">
-                    Criação de testes unitários e testes de integração para garantir qualidade e confiabilidade do
-                    código.
+                    Testes unitários e de integração para manter a qualidade do código e reduzir regressões.
                   </p>
                 </CardContent>
               </Card>

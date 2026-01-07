@@ -34,7 +34,7 @@ export function HeroSection() {
             <div className="flex-1 text-center md:text-left">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 text-balance">Talysson Moura</h1>
               <p className="text-lg sm:text-xl text-muted-foreground mb-2 underline decoration-muted-foreground/30 underline-offset-4">
-                Desenvolvedor de Software / Analista de Dados em Investimentos 
+                Desenvolvedor de Software | Product Owner
               </p>
               <p className="text-sm sm:text-base text-muted-foreground mb-6 flex items-center justify-center md:justify-start gap-2">
                 <span className="inline-block w-2 h-2 bg-primary rounded-full"></span>
@@ -42,9 +42,7 @@ export function HeroSection() {
               </p>
 
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed mb-8 text-pretty">
-                Transformo ideias em soluções digitais eficientes e insights acionáveis. Especializado em
-                desenvolvimento web moderno e análise de dados para criar sistemas que conectam pessoas, tecnologia e
-                inteligência de forma intuitiva, gerando valor estratégico e financeiro.
+                Transformo ideias em soluções digitais eficientes. Especializado em desenvolvimento web moderno, arquiteturas backend e práticas de produto. Experiência com PHP, Postgres, Kanban e Azure DevOps para entrega contínua e alinhamento com áreas de negócio.
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
