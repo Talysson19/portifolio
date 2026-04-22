@@ -25,13 +25,19 @@ const softwareProjects = [
     title: "Sistema de Gerenciamento de Tarefas",
     description:
       "Aplicação para organização pessoal com funcionalidades completas de CRUD para tarefas, filtros e categorização.",
-    technologies: ["React", "TypeScript", "Node.js", "Postgres"],
+    technologies: ["React", "TypeScript", "PHP", "Laravel", "MySQL"],
   },
   {
     title: "Atualização layout modulo simpático oratória para unifenas",
     description:
       "Aplicação do modulo de oratória do curso de direito da unifenas",
     technologies: ["React", "TypeScript", "Node.js", "API do gemini"],
+  },
+  {
+    title: "Sistema de Quizz para igreja",
+    description:
+      "Este projeto é uma API robusta desenvolvida em Laravel 11, focada em gerenciar o aprendizado de jovens em paróquias através de quizzes, ranking e certificação automatizada.",
+    technologies: ["React", "TypeScript", "PHP", "Laravel", "MySQL"],
   },
 ]
 
