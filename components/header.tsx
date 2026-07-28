@@ -62,6 +62,12 @@ export function Header() {
               Sobre
             </button>
             <button
+              onClick={() => scrollToSection("servicos")}
+              className="text-sm sm:text-base text-muted-foreground hover:text-foreground transition-colors px-2 sm:px-3 py-2"
+            >
+              Serviços
+            </button>
+            <button
               onClick={() => scrollToSection("projetos")}
               className="text-sm sm:text-base text-muted-foreground hover:text-foreground transition-colors px-2 sm:px-3 py-2"
             >

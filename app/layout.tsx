@@ -19,9 +19,13 @@ const robotoMono = Roboto_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Talysson Moura - Portfolio",
-  description: "Desenvolvedor de Software e Analista de Dados",
+  title: "Talysson Moura | Full Stack Developer",
+  description: "Desenvolvedor Full Stack especializado na criação de produtos digitais, SaaS e sistemas corporativos sob medida.",
   generator: "v0.app",
+  icons: {
+    icon: "https://scjmnsuidsjcnerccxhe.supabase.co/storage/v1/object/public/images/public/w88c7ii8o7.png",
+    apple: "https://scjmnsuidsjcnerccxhe.supabase.co/storage/v1/object/public/images/public/w88c7ii8o7.png",
+  },
 }
 
 export default function RootLayout({

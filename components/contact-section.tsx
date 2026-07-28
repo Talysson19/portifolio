@@ -12,10 +12,9 @@ export function ContactSection() {
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-5xl mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Vamos Conversar?</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold mb-4">Vamos transformar sua ideia em um software comercial?</h2>
             <p className="text-base sm:text-lg text-muted-foreground max-w-2xl mx-auto text-pretty">
-              Estou sempre aberto a novas oportunidades e projetos interessantes. Entre em contato e vamos criar algo
-              incrível juntos!
+              Se você procura um desenvolvedor full stack estruturado para tirar seu projeto do papel ou deseja construir um sistema sob medida para sua empresa, será um prazer conversar.
             </p>
           </div>
 
