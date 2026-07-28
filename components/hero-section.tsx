@@ -116,7 +116,9 @@ export function HeroSection() {
                 return (
                   <div
                     key={i}
-                    className="p-4 rounded-xl border border-border/50 bg-card/50 hover:bg-card hover:border-primary/30 transition-all duration-300 flex flex-col justify-between space-y-3"
+                    className={`p-4 rounded-xl border border-border/50 bg-card/50 hover:bg-card hover:border-primary/30 transition-all duration-300 flex flex-col justify-between space-y-3 ${
+                      i === 4 ? "col-span-2 md:col-span-1" : ""
+                    }`}
                   >
                     <div className="p-2 bg-primary/10 rounded-lg w-fit text-primary">
                       <IconComponent className="h-5 w-5" />
