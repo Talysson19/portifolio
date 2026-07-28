@@ -37,7 +37,7 @@ export function Header() {
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled || isMenuOpen ? "bg-background/95 backdrop-blur-sm border-b border-border" : "bg-transparent"
+        isScrolled || isMenuOpen ? "bg-background border-b border-border" : "bg-transparent"
       }`}
     >
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
@@ -127,7 +127,7 @@ export function Header() {
       )}
 
       <div
-        className={`fixed inset-y-0 right-0 z-50 w-full sm:max-w-xs bg-background/95 backdrop-blur-md border-l border-border px-6 py-6 shadow-xl transition-all duration-300 md:hidden transform flex flex-col ${
+        className={`fixed inset-y-0 right-0 z-50 w-full sm:max-w-xs bg-background border-l border-border px-6 py-6 shadow-xl transition-all duration-300 md:hidden transform flex flex-col ${
           isMenuOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
