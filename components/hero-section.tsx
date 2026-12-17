@@ -60,7 +60,7 @@ export function HeroSection() {
               <div className="absolute -inset-1 bg-gradient-to-r from-primary to-indigo-500 rounded-full blur opacity-30 group-hover:opacity-50 transition duration-1000 group-hover:duration-200" />
               <div className="relative w-48 h-48 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full overflow-hidden border-2 border-border/80 bg-background">
                 <Image
-                  src="https://scjmnsuidsjcnerccxhe.supabase.co/storage/v1/object/public/images/public/w88c7ii8o7.png"
+                  src="/talysson-moura.jpg"
                   alt="Foto de Talysson Moura, Product Owner e Desenvolvedor Full Stack"
                   fill
                   className="object-cover"

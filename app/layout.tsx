@@ -23,8 +23,8 @@ export const metadata: Metadata = {
   title: site.title,
   description: site.description,
   icons: {
-    icon: "https://scjmnsuidsjcnerccxhe.supabase.co/storage/v1/object/public/images/public/w88c7ii8o7.png",
-    apple: "https://scjmnsuidsjcnerccxhe.supabase.co/storage/v1/object/public/images/public/w88c7ii8o7.png",
+    icon: "/icone.png",
+    apple: "/icone.png",
   },
 }
 
