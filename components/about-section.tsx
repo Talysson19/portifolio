@@ -103,7 +103,7 @@ export function AboutSection() {
                 Tive a oportunidade de atuar como <strong>Analista de Processos (Product Owner)</strong> no setor financeiro. Essa experiência foi fundamental, pois me ensinou a estruturar requisitos, conversar com clientes e priorizar o que realmente importa antes de encostar em uma linha de código. Hoje, trago essa bagagem estratégica para o desenvolvimento de software Full Stack.
               </p>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed text-pretty">
-                Com o desejo de criar soluções comerciais robustas, atuo no desenvolvimento de software de ponta a ponta, projetando sistemas customizados sob medida e escalando produtos SaaS estáveis, sempre unindo engenharia de qualidade a uma sólida visão de produto.
+                Com o desejo de criar soluções comerciais robustas, atuo no desenvolvimento de software de ponta a ponta, projetando sistemas sob medida, do levantamento de requisitos à publicação, sempre unindo engenharia de qualidade a uma sólida visão de produto.
               </p>
             </div>
 
