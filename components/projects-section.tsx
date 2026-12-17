@@ -38,7 +38,7 @@ const projects: Project[] = [
     category: "Gestão Esportiva",
     status: "Pré-lançamento",
     description: "Sistema de reservas e gestão de quadras esportivas.",
-    role: "Desenvolvedor Full Stack",
+    role: "Definição do escopo do MVP e dos planos de assinatura, e desenvolvimento full stack",
     features: [
       "Agenda com bloqueio de conflitos",
       "Pagamentos parciais (Pix, dinheiro, cartão)",
@@ -52,7 +52,7 @@ const projects: Project[] = [
     status: "Em uso",
     description:
       "Sistema de controle de estoque por lote e validade, entregue em 5 etapas com testes automatizados.",
-    role: "Desenvolvedor Full Stack (estágio)",
+    role: "Planejamento e entrega em 5 etapas (estágio)",
     features: [
       "Controle por lote e validade",
       "Baixa pelo lote que vence primeiro",

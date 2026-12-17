@@ -18,8 +18,8 @@ export function AboutSection() {
     },
     {
       year: "Nov/2025 – Jul/2026",
-      title: "Product Owner (Setor Financeiro)",
-      description: "Product Owner em empresa do setor financeiro, em time com PM, Scrum Master, devs e QAs.",
+      title: "Analista de Processos (Product Owner)",
+      description: "Atuação como Product Owner em empresa do setor financeiro, em time com PM, Scrum Master, devs e QAs.",
       icon: Briefcase,
     },
     {
@@ -49,7 +49,7 @@ export function AboutSection() {
     {
       year: "Hoje",
       title: "Próximos Passos",
-      description: "Buscando oportunidades como PO ou desenvolvedor, estudando gestão ágil e AWS.",
+      description: "Buscando oportunidades como PO, analista de processos ou desenvolvedor, estudando gestão ágil e AWS.",
       icon: Compass,
     },
   ]
@@ -76,6 +76,9 @@ export function AboutSection() {
     "Claude API",
     "Scrum",
     "Kanban",
+    "Jira",
+    "Trello",
+    "Notion",
     "AWS (em estudo)",
   ]
 
@@ -97,7 +100,7 @@ export function AboutSection() {
                 Minha jornada na tecnologia começou na faculdade de Ciência da Computação, mas foi na prática que descobri a minha paixão: <strong>tirar ideias do papel e transformá-las em softwares eficientes e comerciais</strong>. Não programo apenas por programar; programo para resolver problemas reais que geram valor direto para empresas e usuários finais.
               </p>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed text-pretty">
-                Tive a oportunidade de atuar como <strong>Product Owner</strong> no setor financeiro. Essa experiência foi fundamental, pois me ensinou a estruturar requisitos, conversar com clientes e priorizar o que realmente importa antes de encostar em uma linha de código. Hoje, trago essa bagagem estratégica para o desenvolvimento de software Full Stack.
+                Tive a oportunidade de atuar como <strong>Analista de Processos (Product Owner)</strong> no setor financeiro. Essa experiência foi fundamental, pois me ensinou a estruturar requisitos, conversar com clientes e priorizar o que realmente importa antes de encostar em uma linha de código. Hoje, trago essa bagagem estratégica para o desenvolvimento de software Full Stack.
               </p>
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed text-pretty">
                 Com o desejo de criar soluções comerciais robustas, atuo no desenvolvimento de software de ponta a ponta, projetando sistemas customizados sob medida e escalando produtos SaaS estáveis, sempre unindo engenharia de qualidade a uma sólida visão de produto.

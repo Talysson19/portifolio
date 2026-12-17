@@ -22,7 +22,7 @@ export function HeroSection() {
     {
       icon: Briefcase,
       title: "Produto",
-      description: "9 meses como Product Owner em empresa do setor financeiro",
+      description: "9 meses como Analista de Processos (Product Owner) em empresa do setor financeiro",
     },
     {
       icon: Rocket,
