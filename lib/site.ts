@@ -5,7 +5,6 @@ export const site = {
   description:
     "Product Owner e Desenvolvedor Full Stack. Bacharel em Ciência da Computação, co-founder da Rage Tech Lab. Sistemas web com Laravel, React, TypeScript e Python, unindo produto e tecnologia.",
   linkedin: "https://www.linkedin.com/in/talysson-moura-0231b5262",
-  // TODO: substituir o arquivo public/CV-TalyssonMoura.pdf pela versão nova do currículo
-  // (mantendo o mesmo nome, nenhum código precisa mudar).
+  // Para atualizar o currículo, troque o arquivo public/CV-TalyssonMoura.pdf mantendo o mesmo nome.
   cv: "/CV-TalyssonMoura.pdf",
 }

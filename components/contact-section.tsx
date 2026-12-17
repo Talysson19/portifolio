@@ -133,7 +133,6 @@ export function ContactSection() {
                 </a>
 
                 <div className="pt-4">
-                  {/* TODO: substituir public/CV-TalyssonMoura.pdf pela versão nova do currículo */}
                   <a href={site.cv} download>
                     <Button
                       variant="outline"
