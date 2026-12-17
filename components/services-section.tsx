@@ -15,7 +15,7 @@ export function ServicesSection() {
     {
       title: "Desenvolvimento SaaS",
       icon: LineChart,
-      description: "Engenharia completa de plataformas de assinatura e produtos de software como serviço (SaaS), cobrindo multi-tenancy, cobranças recorrentes e dashboards analíticos.",
+      description: "Engenharia completa de plataformas de assinatura e produtos de software como serviço (SaaS), cobrindo arquitetura multi-tenant, cobranças recorrentes e dashboards analíticos.",
       details: [
         "Arquiteturas multi-tenant",
         "Integração com gateways de pagamento",

@@ -1,4 +1,4 @@
-import { GraduationCap, Code2, Briefcase, Building, Rocket, Star, Compass, Sparkles } from "lucide-react"
+import { GraduationCap, Code2, Briefcase, Rocket, Star, Compass, Sparkles, ClipboardCheck, Package, Award } from "lucide-react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 
@@ -7,37 +7,49 @@ export function AboutSection() {
     {
       year: "2023",
       title: "Ciência da Computação (UNIFENAS)",
-      description: "Início da graduação acadêmica, consolidando bases de algoritmos, lógica, estruturas de dados e engenharia de software.",
+      description: "Início da graduação em Ciência da Computação.",
       icon: GraduationCap,
     },
     {
-      year: "2023 - 2024",
+      year: "2023 – 2025",
       title: "Primeiros Projetos Full Stack",
-      description: "Desenvolvimento de sistemas web dinâmicos e APIs REST, aplicando teoria acadêmica em projetos práticos de software.",
+      description: "Primeiros projetos full stack e APIs REST.",
       icon: Code2,
     },
     {
-      year: "2024",
-      title: "Product Owner (Financeiro)",
-      description: "Atuação direta em refinamento técnico, priorização de backlog e alinhamento de stakeholders. Desenvolvi forte visão de negócio e mapeamento de fluxos de produto.",
+      year: "Nov/2025 – Jul/2026",
+      title: "Product Owner (Setor Financeiro)",
+      description: "Product Owner em empresa do setor financeiro, em time com PM, Scrum Master, devs e QAs.",
       icon: Briefcase,
     },
     {
-      year: "2024",
-      title: "Desenvolvimento Independente",
-      description: "Início da atuação autônoma desenvolvendo sistemas corporativos customizados sob medida e produtos de software como serviço (SaaS) para clientes.",
-      icon: Code2,
-    },
-    {
-      year: "2025",
-      title: "Primeiros SaaS Publicados",
-      description: "Colocação de produtos reais em produção no mercado (como o QuadraSync), lidando com arquitetura multi-tenant, gateways de pagamento e usuários reais.",
+      year: "Abr/2026",
+      title: "Rage Tech Lab",
+      description: "Co-fundação da Rage Tech Lab.",
       icon: Rocket,
     },
     {
+      year: "Out/2026",
+      title: "Conferência de Estoque em Uso",
+      description: "Sistema de conferência de estoque em uso em fábrica de óculos, com mais de 1.100 peças na primeira conferência.",
+      icon: ClipboardCheck,
+    },
+    {
+      year: "Out – Nov/2026",
+      title: "Estágio — Padaria Relíquia",
+      description: "Desenvolvimento do sistema de estoque da Padaria Relíquia.",
+      icon: Package,
+    },
+    {
+      year: "Dez/2026",
+      title: "Formatura e TCC Aprovado",
+      description: "Conclusão da graduação e aprovação do TCC Conecta Cidade.",
+      icon: Award,
+    },
+    {
       year: "Hoje",
-      title: "Evolução e Expansão",
-      description: "8º período da faculdade (previsão de formatura em Dezembro de 2026), construindo novos produtos digitais e atuando em projetos corporativos de relevância.",
+      title: "Próximos Passos",
+      description: "Buscando oportunidades como PO ou desenvolvedor, estudando gestão ágil e AWS.",
       icon: Compass,
     },
   ]
@@ -45,19 +57,26 @@ export function AboutSection() {
   const technologies = [
     "Laravel",
     "PHP",
+    "Python",
+    "FastAPI",
     "React",
     "Next.js",
     "TypeScript",
     "JavaScript",
+    "Tailwind CSS",
     "MySQL",
+    "PostgreSQL",
+    "MongoDB",
     "Supabase",
     "Docker",
     "Git",
     "REST API",
-    "Tailwind CSS",
+    "OpenAI API",
     "Google Gemini API",
-    "ChatGPT API",
-    "Claude",
+    "Claude API",
+    "Scrum",
+    "Kanban",
+    "AWS (em estudo)",
   ]
 
   return (
@@ -110,21 +129,14 @@ export function AboutSection() {
               <p className="text-sm text-muted-foreground">O caminho percorrido até aqui</p>
             </div>
 
-            <div className="relative border-l border-border/80 ml-4 md:ml-32 space-y-12">
+            <div className="relative border-l border-border/80 ml-4 md:ml-52 space-y-12">
               {timelineEvents.map((event, i) => {
                 const IconComponent = event.icon
                 return (
                   <div key={i} className="relative pl-8 md:pl-12 group">
-                    {/* Ano na esquerda em telas maiores */}
-                    <div className="hidden md:block absolute right-full mr-12 top-1 text-right whitespace-nowrap">
-                      <span className="text-sm font-bold text-primary bg-primary/10 px-2 py-0.5 rounded-md border border-primary/20 whitespace-nowrap">
-                        {event.year}
-                      </span>
-                    </div>
-
-                    {/* Ano visível no mobile */}
-                    <div className="md:hidden mb-2">
-                      <span className="text-xs font-bold text-primary bg-primary/10 px-2.5 py-0.5 rounded-md border border-primary/20">
+                    {/* Período: acima do título no mobile, à esquerda da linha em telas maiores */}
+                    <div className="mb-2 md:mb-0 md:absolute md:right-full md:mr-8 md:top-1 whitespace-nowrap">
+                      <span className="text-xs md:text-sm font-bold text-primary bg-primary/10 px-2.5 py-0.5 rounded-md border border-primary/20">
                         {event.year}
                       </span>
                     </div>

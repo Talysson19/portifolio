@@ -1,27 +1,27 @@
-import { Play, Sparkles, BookOpen } from "lucide-react"
+import { Rocket, Sparkles, ShoppingCart } from "lucide-react"
 
 export function CurrentlyDeveloping() {
   const activeProjects = [
     {
       title: "QuadraSync",
-      status: "Em Produção",
-      statusColor: "bg-green-500",
-      icon: Play,
-      description: "Sistema SaaS completo para gestão de quadras esportivas. Automatiza reservas, controla fluxos financeiros e processa pagamentos online integrados, servindo clientes reais.",
+      status: "Pré-lançamento",
+      statusColor: "bg-amber-500",
+      icon: Rocket,
+      description: "Reservas e gestão de quadras esportivas: agenda com bloqueio de conflitos, pagamentos parciais (Pix, dinheiro, cartão) e painel financeiro.",
     },
     {
       title: "Sistemas & SaaS",
-      status: "Desenvolvimento Ativo",
+      status: "Desenvolvimento ativo",
       statusColor: "bg-blue-500",
       icon: Sparkles,
       description: "Atuando como desenvolvedor independente no planejamento e codificação de novas soluções web corporativas e na evolução de plataformas de software comerciais.",
     },
     {
-      title: "Gestão Municipal (TCC)",
-      status: "Em Desenvolvimento",
-      statusColor: "bg-amber-500",
-      icon: BookOpen,
-      description: "Trabalho de conclusão de curso focado no impacto social: um sistema robusto para prefeituras que otimiza, rastreia e moderniza a gestão de demandas públicas da população.",
+      title: "SyncSports",
+      status: "Em desenvolvimento",
+      statusColor: "bg-blue-500",
+      icon: ShoppingCart,
+      description: "E-commerce com gestão de estoque.",
     },
   ]
 

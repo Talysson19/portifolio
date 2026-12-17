@@ -1,4 +1,5 @@
 import { Mail, Phone, MapPin, Linkedin, Github, Instagram } from "lucide-react"
+import { site } from "@/lib/site"
 
 export function Footer() {
   return (
@@ -9,7 +10,7 @@ export function Footer() {
             <div>
               <h3 className="text-lg font-bold mb-4">Talysson Moura</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Desenvolvedor de Software com experiência em criação de aplicações web. Apaixonado por tecnologia e sempre em busca de novos desafios.
+                {site.role}. Apaixonado por tecnologia e sempre em busca de novos desafios.
               </p>
             </div>
 
@@ -41,7 +42,7 @@ export function Footer() {
               <h3 className="text-lg font-bold mb-4">Redes Sociais</h3>
               <div className="flex gap-4">
                 <a
-                  href="https://www.linkedin.com/in/talysson-moura"
+                  href={site.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-2 bg-secondary rounded-lg hover:bg-primary/10 hover:text-primary transition-colors"

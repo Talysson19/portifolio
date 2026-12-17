@@ -1,27 +1,98 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
-import { Code2, CheckCircle2 } from "lucide-react"
+import { Button } from "@/components/ui/button"
+import { Code2, CheckCircle2, ExternalLink, UserRound } from "lucide-react"
+import Image from "next/image"
 
-const projects = [
+type Project = {
+  title: string
+  category: string
+  status?: string
+  description: string
+  role: string
+  features: string[]
+  technologies: string[]
+  // Opcionais: o botão e o print só aparecem no card quando preenchidos.
+  link?: string // ex.: "https://meuprojeto.com"
+  image?: string // ex.: "/projetos/quadrasync.png" (arquivo em public/projetos)
+}
+
+const projects: Project[] = [
+  {
+    title: "Sistema de Conferência de Estoque",
+    category: "Operação & Estoque",
+    status: "Em uso",
+    description:
+      "Várias pessoas conferem o estoque ao mesmo tempo pelo celular, com sincronização em tempo real. Mais de 1.100 peças na primeira conferência real.",
+    role: "Desenvolvedor Full Stack",
+    features: [
+      "Conferência simultânea por várias pessoas, pelo celular",
+      "Sincronização em tempo real",
+      "Modo offline",
+      "Relatórios em Excel",
+    ],
+    technologies: ["React", "TypeScript", "Vite", "Supabase (Postgres, Auth, Realtime, Edge Functions)", "Docker"],
+  },
   {
     title: "QuadraSync",
-    category: "SaaS em Produção",
-    description:
-      "Plataforma completa de software como serviço (SaaS) focada na automação e gestão operacional de quadras e complexos esportivos.",
+    category: "Gestão Esportiva",
+    status: "Pré-lançamento",
+    description: "Sistema de reservas e gestão de quadras esportivas.",
+    role: "Desenvolvedor Full Stack",
     features: [
-      "Agendamento de reservas automatizado e dinâmico",
-      "Dashboard financeiro com fluxo de caixa integrado",
-      "Processamento e split de pagamentos online na plataforma",
-      "Arquitetura escalável multi-tenant (dados isolados)",
-      "UX fluida projetada para o uso mobile rápido"
+      "Agenda com bloqueio de conflitos",
+      "Pagamentos parciais (Pix, dinheiro, cartão)",
+      "Painel financeiro",
     ],
-    technologies: ["Laravel", "PHP", "React", "Tailwind CSS", "Supabase", "MySQL", "REST API", "Docker"],
+    technologies: ["Laravel", "Blade", "Tailwind CSS", "Alpine.js", "MySQL"],
+  },
+  {
+    title: "Controle de Estoque — Padaria Relíquia",
+    category: "Estágio",
+    status: "Em uso",
+    description:
+      "Sistema de controle de estoque por lote e validade, entregue em 5 etapas com testes automatizados.",
+    role: "Desenvolvedor Full Stack (estágio)",
+    features: [
+      "Controle por lote e validade",
+      "Baixa pelo lote que vence primeiro",
+      "Alertas e lista de compras",
+      "Relatórios",
+    ],
+    technologies: ["Laravel", "Blade", "Tailwind CSS", "Alpine.js", "MySQL", "PHPUnit"],
+  },
+  {
+    title: "JujuArt",
+    category: "Catálogo & Gestão",
+    status: "Publicado",
+    description: "Catálogo online e painel de gestão para papelaria artesanal.",
+    role: "Desenvolvedor Full Stack",
+    features: [
+      "Catálogo online de produtos",
+      "Painel de gestão com Kanban de produção",
+      "Integração com WhatsApp",
+    ],
+    technologies: ["Laravel (API REST, Sanctum, Repository Pattern)", "React", "TypeScript", "Tailwind CSS"],
+  },
+  {
+    title: "PARTIU",
+    category: "Mobilidade",
+    status: "Em desenvolvimento",
+    description: "Plataforma de caronas com foco em segurança no pagamento e na conversa entre usuários.",
+    role: "Desenvolvedor Full Stack",
+    features: [
+      "Pagamento em garantia",
+      "Trilha de auditoria",
+      "Proteção contra fraude no chat",
+    ],
+    technologies: ["Python (FastAPI)", "MongoDB", "React", "Tailwind CSS"],
   },
   {
     title: "Quizizz Igreja",
-    category: "SaaS Multi-tenant",
+    category: "SaaS multi-tenant",
     description:
       "Sistema de gamificação desenvolvido para modernizar o aprendizado e engajamento de jovens em paróquias e grupos juvenis.",
+    role: "Desenvolvedor Full Stack",
     features: [
       "Arquitetura SaaS multi-tenant para atender múltiplas igrejas",
       "Gamificação com quizzes temáticos e rankings dinâmicos",
@@ -36,6 +107,7 @@ const projects = [
     category: "Inteligência Artificial",
     description:
       "Aplicação inteligente voltada para o aprimoramento de oratória, utilizando modelos de linguagem natural para fornecer feedback instantâneo.",
+    role: "Desenvolvedor Full Stack",
     features: [
       "Integração nativa com a API do Google Gemini",
       "Análise semântica e comportamental do discurso inserido",
@@ -45,43 +117,16 @@ const projects = [
     technologies: ["React", "TypeScript", "Node.js", "Google Gemini API", "Tailwind CSS"],
   },
   {
-    title: "Gestão de Demandas Públicas (TCC)",
-    category: "Engenharia & Impacto Social",
-    description:
-      "Sistema moderno desenvolvido como projeto de TCC voltado a aproximar a população da administração municipal e prefeituras.",
+    title: "Conecta Cidade (TCC)",
+    category: "Engajamento Cívico",
+    status: "TCC aprovado",
+    description: "Aplicativo de engajamento cívico e zeladoria urbana.",
+    role: "Desenvolvedor Full Stack (TCC)",
     features: [
-      "Canal digital direto para o cidadão reportar demandas e solicitações",
-      "Tramitação de processos e controle de status interno para servidores",
-      "Geração de relatórios de eficiência e gargalos de atendimento",
-      "Rastreamento de chamados via protocolo público"
+      "Trabalho de conclusão de curso aprovado (UNIFENAS)",
+      "Apresentado no VIII Congresso de Computação",
     ],
     technologies: ["React", "Laravel", "MySQL", "REST API", "Tailwind CSS"],
-  },
-  {
-    title: "JujuArt",
-    category: "E-commerce & Custom System",
-    description:
-      "Sistema de vendas e gestão customizado para um negócio de papelaria personalizada e encadernação artística.",
-    features: [
-      "Catálogo dinâmico com fotos e variações de produtos personalizados",
-      "Carrinho de compras e fluxo de pedidos sob medida",
-      "Interface administrativa para controle de estoque e status de produção",
-      "UX limpo facilitando a conversão de clientes"
-    ],
-    technologies: ["React", "Node.js", "MySQL", "Tailwind CSS"],
-  },
-  {
-    title: "Partiu",
-    category: "Mobilidade Urbana",
-    description:
-      "Plataforma MVP de caronas compartilhadas inspirada em soluções líderes de mercado, focada na segurança e praticidade do usuário.",
-    features: [
-      "Algoritmo para cruzamento de rotas de motoristas e passageiros",
-      "Sistema interno de bate-papo e acerto de detalhes",
-      "Cadastro seguro de motoristas e passageiros com moderação",
-      "Painel de avaliações recíprocas após cada trajeto"
-    ],
-    technologies: ["PHP", "MySQL", "Bootstrap", "JavaScript"],
   },
 ]
 
@@ -105,12 +150,26 @@ export function ProjectsSection() {
             {projects.map((project, index) => (
               <Card key={index} className="bg-card/45 border-border/60 hover:border-primary/45 transition-all duration-300 flex flex-col justify-between overflow-hidden shadow-sm">
                 <div>
+                  {/* Print do projeto */}
+                  {project.image && (
+                    <div className="relative aspect-video -mt-6 mb-6 border-b border-border/40 bg-muted/20">
+                      <Image src={project.image} alt={`Tela do projeto ${project.title}`} fill className="object-cover object-top" />
+                    </div>
+                  )}
+
                   {/* Categoria / Label superior */}
-                  <div className="px-6 pt-6 flex justify-between items-center">
+                  <div className="px-6 pt-6 flex justify-between items-center gap-3">
                     <span className="text-xs font-bold uppercase tracking-wider text-primary">
                       {project.category}
                     </span>
-                    <Code2 className="h-4 w-4 text-muted-foreground/50" />
+                    {project.status ? (
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-xs font-semibold whitespace-nowrap bg-secondary text-foreground border border-border">
+                        <span className="w-1.5 h-1.5 rounded-full bg-primary" />
+                        {project.status}
+                      </span>
+                    ) : (
+                      <Code2 className="h-4 w-4 text-muted-foreground/50" />
+                    )}
                   </div>
 
                   <CardHeader className="pb-4">
@@ -118,6 +177,12 @@ export function ProjectsSection() {
                     <CardDescription className="text-sm text-muted-foreground leading-relaxed mt-1">
                       {project.description}
                     </CardDescription>
+                    <p className="flex items-start gap-2 text-xs sm:text-sm text-muted-foreground pt-1">
+                      <UserRound className="h-4 w-4 text-primary flex-shrink-0 mt-0.5" />
+                      <span>
+                        <strong className="text-foreground">Minha função:</strong> {project.role}
+                      </span>
+                    </p>
                   </CardHeader>
 
                   <CardContent className="space-y-4">
@@ -139,11 +204,19 @@ export function ProjectsSection() {
                 <div className="p-6 border-t border-border/40 mt-auto bg-muted/10">
                   <div className="flex flex-wrap gap-1.5">
                     {project.technologies.map((tech, techIndex) => (
-                      <Badge key={techIndex} variant="secondary" className="text-[10px] font-semibold py-0.5 px-2 bg-secondary/80 border border-border/60">
+                      <Badge key={techIndex} variant="secondary" className="text-[10px] font-semibold py-0.5 px-2 whitespace-normal bg-secondary/80 border border-border/60">
                         {tech}
                       </Badge>
                     ))}
                   </div>
+                  {project.link && (
+                    <Button variant="outline" size="sm" className="mt-4" asChild>
+                      <a href={project.link} target="_blank" rel="noopener noreferrer">
+                        <ExternalLink className="mr-2 h-4 w-4" />
+                        Ver projeto
+                      </a>
+                    </Button>
+                  )}
                 </div>
               </Card>
             ))}

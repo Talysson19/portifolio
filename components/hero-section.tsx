@@ -1,8 +1,9 @@
 "use client"
 
-import { ArrowRight, Briefcase, GraduationCap, Rocket, Brain, Laptop } from "lucide-react"
+import { ArrowRight, Briefcase, GraduationCap, Rocket, Brain, Laptop, Cloud } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import Image from "next/image"
+import { site } from "@/lib/site"
 
 export function HeroSection() {
   const scrollToSection = (id: string) => {
@@ -16,27 +17,32 @@ export function HeroSection() {
     {
       icon: GraduationCap,
       title: "Acadêmico",
-      description: "8º período de Ciência da Computação (UNIFENAS)",
+      description: "Bacharel em Ciência da Computação — UNIFENAS (2026)",
     },
     {
       icon: Briefcase,
       title: "Produto",
-      description: "8 meses como Product Owner (Financeiro)",
+      description: "9 meses como Product Owner em empresa do setor financeiro",
     },
     {
       icon: Rocket,
       title: "Produção",
-      description: "Diversos sistemas reais e SaaS publicados",
+      description: "Sistemas em uso real: conferência de estoque em fábrica e controle de estoque em padaria",
     },
     {
       icon: Brain,
       title: "Inteligência Artificial",
-      description: "Experiência com APIs do Gemini, Claude e OpenAI",
+      description: "Experiência com OpenAI API, Google Gemini API e Claude API",
     },
     {
       icon: Laptop,
       title: "Independente",
       description: "Desenvolvimento autônomo de sistemas",
+    },
+    {
+      icon: Cloud,
+      title: "Nuvem",
+      description: "Estudando AWS (Cloud Practitioner)",
     },
   ]
 
@@ -55,7 +61,7 @@ export function HeroSection() {
               <div className="relative w-48 h-48 sm:w-56 sm:h-56 md:w-64 md:h-64 rounded-full overflow-hidden border-2 border-border/80 bg-background">
                 <Image
                   src="https://scjmnsuidsjcnerccxhe.supabase.co/storage/v1/object/public/images/public/w88c7ii8o7.png"
-                  alt="Talysson Moura"
+                  alt="Foto de Talysson Moura, Product Owner e Desenvolvedor Full Stack"
                   fill
                   className="object-cover"
                   priority
@@ -67,18 +73,18 @@ export function HeroSection() {
               <div className="space-y-2">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-primary/10 text-primary border border-primary/20">
                   <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
-                  Full Stack Developer
+                  {site.role}
                 </span>
                 <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-foreground">
                   Talysson Moura
                 </h1>
                 <p className="text-xl sm:text-2xl font-semibold bg-gradient-to-r from-foreground to-muted-foreground bg-clip-text text-transparent">
-                  Construindo produtos digitais, SaaS e soluções que resolvem problemas reais.
+                  Uno visão de produto e desenvolvimento para criar sistemas que resolvem problemas reais de negócio.
                 </p>
               </div>
 
               <p className="text-base sm:text-lg text-muted-foreground leading-relaxed text-balance">
-                Desenvolvedor Full Stack especializado em <strong>Laravel</strong>, <strong>React</strong>, APIs REST e Integrações de IA. Atuo de forma autônoma no desenho de arquiteturas de software de alta performance e na entrega de produtos SaaS estáveis, seguros e prontos para o mercado.
+                Bacharel em Ciência da Computação e co-founder da <strong>Rage Tech Lab</strong>. Desenvolvo sistemas web com <strong>Laravel</strong>, <strong>React</strong>, <strong>TypeScript</strong> e <strong>Python</strong>, unindo produto e tecnologia.
               </p>
 
               <div className="flex flex-col sm:flex-row flex-wrap gap-4 justify-center md:justify-start pt-2">
@@ -110,15 +116,13 @@ export function HeroSection() {
             <h2 className="text-xs font-semibold uppercase tracking-wider text-muted-foreground/80 mb-6 text-center md:text-left">
               Credenciais e Indicadores de Confiança
             </h2>
-            <div className="grid grid-cols-2 md:grid-cols-5 gap-4">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
               {indicators.map((ind, i) => {
                 const IconComponent = ind.icon
                 return (
                   <div
                     key={i}
-                    className={`p-4 rounded-xl border border-border/50 bg-card/50 hover:bg-card hover:border-primary/30 transition-all duration-300 flex flex-col justify-between space-y-3 ${
-                      i === 4 ? "col-span-2 md:col-span-1" : ""
-                    }`}
+                    className="p-4 rounded-xl border border-border/50 bg-card/50 hover:bg-card hover:border-primary/30 transition-all duration-300 flex flex-col space-y-3"
                   >
                     <div className="p-2 bg-primary/10 rounded-lg w-fit text-primary">
                       <IconComponent className="h-5 w-5" />

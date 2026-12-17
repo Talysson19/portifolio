@@ -3,6 +3,7 @@
 import { Mail, Phone, MapPin, Clock, Linkedin, Github, Instagram, MessageCircle, Download } from "lucide-react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
+import { site } from "@/lib/site"
 
 export function ContactSection() {
   // A função handleDownloadCV não é mais necessária
@@ -19,7 +20,7 @@ export function ContactSection() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-8 mb-8">
-            <Card className="bg-card border-border">
+            <Card className="bg-card border-border min-w-0">
               <CardHeader>
                 <CardTitle className="text-xl">Informações de Contato</CardTitle>
               </CardHeader>
@@ -74,13 +75,13 @@ export function ContactSection() {
               </CardContent>
             </Card>
 
-            <Card className="bg-card border-border">
+            <Card className="bg-card border-border min-w-0">
               <CardHeader>
                 <CardTitle className="text-xl">Redes Sociais</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <a
-                  href="https://www.linkedin.com/in/talysson-moura-02"
+                  href={site.linkedin}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 p-3 rounded-lg hover:bg-secondary transition-colors group"
@@ -88,7 +89,7 @@ export function ContactSection() {
                   <Linkedin className="h-5 w-5 text-primary group-hover:scale-110 transition-transform" />
                   <div>
                     <p className="text-sm text-muted-foreground">LinkedIn</p>
-                    <p className="text-foreground group-hover:text-primary transition-colors">/talysson-moura</p>
+                    <p className="text-foreground break-all group-hover:text-primary transition-colors">/talysson-moura-0231b5262</p>
                   </div>
                 </a>
 
@@ -101,7 +102,7 @@ export function ContactSection() {
                   <Github className="h-5 w-5 text-primary group-hover:scale-110 transition-transform" />
                   <div>
                     <p className="text-sm text-muted-foreground">GitHub</p>
-                    <p className="text-foreground group-hover:text-primary transition-colors">/Talysson19</p>
+                    <p className="text-foreground break-all group-hover:text-primary transition-colors">/Talysson19</p>
                   </div>
                 </a>
 
@@ -114,7 +115,7 @@ export function ContactSection() {
                   <Instagram className="h-5 w-5 text-primary group-hover:scale-110 transition-transform" />
                   <div>
                     <p className="text-sm text-muted-foreground">Instagram</p>
-                    <p className="text-foreground group-hover:text-primary transition-colors">@talyssonmoura04</p>
+                    <p className="text-foreground break-all group-hover:text-primary transition-colors">@talyssonmoura04</p>
                   </div>
                 </a>
 
@@ -125,14 +126,15 @@ export function ContactSection() {
                   <Mail className="h-5 w-5 text-primary group-hover:scale-110 transition-transform" />
                   <div>
                     <p className="text-sm text-muted-foreground">Email</p>
-                    <p className="text-foreground group-hover:text-primary transition-colors">
+                    <p className="text-foreground break-all group-hover:text-primary transition-colors">
                       mouratalysson3@gmail.com
                     </p>
                   </div>
                 </a>
 
                 <div className="pt-4">
-                  <a href="/CV-TalyssonMoura.pdf" download>
+                  {/* TODO: substituir public/CV-TalyssonMoura.pdf pela versão nova do currículo */}
+                  <a href={site.cv} download>
                     <Button
                       variant="outline"
                       className="w-full border-border hover:bg-secondary bg-transparent"
